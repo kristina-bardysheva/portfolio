@@ -11,6 +11,7 @@ Not a fit for: UX research or end-to-end product UX roles (her focus is store co
 - App Store screenshot systems: first-screenshot storytelling, bold captions, real UI on devices, consistent rhythm across the set, before/after redesigns
 - AI-powered creative design: generates and art-directs AI portraits, models and styles (Midjourney, Adobe Firefly, Hailuo AI, ChatGPT, Claude) for store visuals aimed at different audiences
 - Mobile app growth design: aligns visuals with conversion goals; treats creatives as hypotheses to test, not portfolio pieces
+- Mobile game ASO and visual design: creates store-page concepts for game categories, balancing visual differentiation, recognizable game cues and clear conversion messaging
 - Supporting craft: UI and product presentation, visual identity, 3D mascots (Cinema 4D, Octane), motion (After Effects), Figma
 
 ## Workflow
@@ -25,7 +26,7 @@ ASO Designer, App Store Designer, Conversion/Creative Designer for mobile apps, 
 
 ## Core expertise
 - ASO design and analytics: high-converting App Store / store visuals backed by audience insights, behavioral patterns and performance metrics
-- Screenshot systems and store creatives for iOS apps (12+ projects: photo/AI editors, collage makers, travel tracker, screen-time control, hairstyle try-on)
+- Screenshot systems and store creatives for iOS apps (13+ projects: photo/AI editors, collage makers, travel tracker, screen-time control, hairstyle try-on and a mobile game ASO concept)
 - UI and product presentation: intuitive interfaces and commercial presentations
 - Visual identity and styling; 3D design, mascot-led storytelling and motion
 - Environmental graphics (earlier career)
@@ -42,6 +43,7 @@ ASO Designer, App Store Designer, Conversion/Creative Designer for mobile apps, 
 - Collage Maker, Photo Collage Maker, Collage Studio: editing features made instantly clear; dark, playful and pastel visual systems
 - Screen Time Control, Time Control: mascot-led storytelling across the screenshot set
 - Body Reshape: AI body editing creatives with model-focused layouts
+- Jackpot World — Private Club mobile game ASO concept: Independent, non-commercial store creative study for a social casino slots game; before/after screenshots show a cohesive visual direction designed to stand out in a crowded category while preserving recognizable game cues and clear messaging. Demonstrates mobile game visual/ASO design, not gameplay design; no live conversion results are claimed.
 Employers: Appify (2023–present), Apalon (2020–2023): both mobile app companies.
 
 ## Experience
